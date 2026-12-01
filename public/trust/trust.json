@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-01",
   "files": [
     {
       "file": "c2pa-anchors.pem",
       "url": "https://raw.githubusercontent.com/c2pa-org/conformance-public/main/trust-list/C2PA-TRUST-LIST.pem",
-      "count": 36
+      "count": 34
     },
     {
       "file": "c2pa-tsa-anchors.pem",
